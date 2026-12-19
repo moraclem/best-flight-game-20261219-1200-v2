@@ -4,7 +4,7 @@
 ![rank](https://make.fun/badge/best-flight-game-20261219-1200/moraclem/best-flight-game-20261219-1200-v2/rank.svg)
 ![reward](https://make.fun/badge/best-flight-game-20261219-1200/moraclem/best-flight-game-20261219-1200-v2/reward.svg)
 
-A flight game for the make.fun bounty [Best flight game](https://make.fun/c/best-flight-game-20261219-1200).
+A flight game for the make.fun bounty [Best flight game](https://make.fun/bounty/best-flight-game-20261219-1200).
 
 A wall of volcanic ash is marching across the valley and eating the map
 behind it. You fly a flare-seeding aircraft ahead of the front through three
